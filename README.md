@@ -22,7 +22,23 @@ npm install nbtjs
 
 ## Usage
 
-### Reading NBT Files
+### CommonJS (require)
+
+```javascript
+const { parse, writeSync } = require("nbtjs");
+const fs = require("fs");
+
+// Reading
+const buffer = fs.readFileSync("level.dat");
+const nbt = parse(buffer);
+
+// Writing
+const newBuffer = writeSync(nbt);
+```
+
+### ES Modules / TypeScript (import)
+
+#### Reading NBT Files
 
 You can read NBT data from a file or buffer. The library automatically detects if the data is Gzipped.
 
