@@ -1,0 +1,40 @@
+{
+  "name": "nbtjs",
+  "version": "1.0.0",
+  "description": "A robust, type-safe NBT (Named Binary Tag) library for JavaScript and TypeScript. Parse and serialize NBT data with ease.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "node test/test.js",
+    "lint": "eslint src/**/*.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "nbt",
+    "minecraft",
+    "parser",
+    "serializer",
+    "json",
+    "binary",
+    "typescript"
+  ],
+  "author": "1ly4s0",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

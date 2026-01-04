@@ -1,0 +1,31 @@
+export enum TagType {
+  End = 0,
+  Byte = 1,
+  Short = 2,
+  Int = 3,
+  Long = 4,
+  Float = 5,
+  Double = 6,
+  ByteArray = 7,
+  String = 8,
+  List = 9,
+  Compound = 10,
+  IntArray = 11,
+  LongArray = 12,
+}
+
+export const TAG_NAMES = {
+  0: 'TAG_End',
+  1: 'TAG_Byte',
+  2: 'TAG_Short',
+  3: 'TAG_Int',
+  4: 'TAG_Long',
+  5: 'TAG_Float',
+  6: 'TAG_Double',
+  7: 'TAG_Byte_Array',
+  8: 'TAG_String',
+  9: 'TAG_List',
+  10: 'TAG_Compound',
+  11: 'TAG_Int_Array',
+  12: 'TAG_Long_Array',
+};
