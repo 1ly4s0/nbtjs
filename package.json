@@ -1,5 +1,5 @@
 {
-  "name": "nbtjs",
+  "name": "js.nbt",
   "version": "1.0.0",
   "description": "A robust, type-safe NBT (Named Binary Tag) library for JavaScript and TypeScript. Parse and serialize NBT data with ease.",
   "main": "./dist/index.js",

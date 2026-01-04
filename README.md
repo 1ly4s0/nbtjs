@@ -1,8 +1,8 @@
-# nbtjs
+# js.nbt
 
-![npm version](https://img.shields.io/npm/v/nbtjs)
-![license](https://img.shields.io/npm/l/nbtjs)
-![downloads](https://img.shields.io/npm/dm/nbtjs)
+![npm version](https://img.shields.io/npm/v/js.nbt)
+![license](https://img.shields.io/npm/l/js.nbt)
+![downloads](https://img.shields.io/npm/dm/js.nbt)
 
 A robust, type-safe, and high-performance NBT (Named Binary Tag) library for JavaScript and TypeScript. Designed to be easy to use while providing full control over the NBT format. Supports both CommonJS and ES Modules.
 
@@ -17,7 +17,7 @@ A robust, type-safe, and high-performance NBT (Named Binary Tag) library for Jav
 ## Installation
 
 ```bash
-npm install nbtjs
+npm install js.nbt
 ```
 
 ## Usage
@@ -25,7 +25,7 @@ npm install nbtjs
 ### CommonJS (require)
 
 ```javascript
-const { parse, writeSync } = require("nbtjs");
+const { parse, writeSync } = require("js.nbt");
 const fs = require("fs");
 
 // Reading
@@ -43,7 +43,7 @@ const newBuffer = writeSync(nbt);
 You can read NBT data from a file or buffer. The library automatically detects if the data is Gzipped.
 
 ```typescript
-import { parse, parseSync } from "nbtjs";
+import { parse, parseSync } from "js.nbt";
 import * as fs from "fs";
 
 // Async
@@ -64,7 +64,7 @@ console.log(nbt);
 You can create NBT data structures and serialize them back to a buffer.
 
 ```typescript
-import { write, writeSync, ParsedNBT } from "nbtjs";
+import { write, writeSync, ParsedNBT } from "js.nbt";
 import * as fs from "fs";
 
 const data: ParsedNBT = {
